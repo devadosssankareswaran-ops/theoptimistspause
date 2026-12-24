@@ -1,0 +1,1007 @@
+{
+  "slug": "ep01-five-minutes",
+  "kind": "fitness",
+  "language": "en",
+  "title": "What If 5 Minutes Every Morning Changed the Next 10 Years of Your Life?",
+  "moral": "Small habits, repeated daily, quietly decide who you become.",
+  "characters": [
+    {
+      "id": "warm",
+      "name": "Arjun (morning road)",
+      "role": "protagonist who keeps the 5-minute habit",
+      "color": "#2E9E5B",
+      "skin": "#C68642",
+      "hair": "#1A120B",
+      "outfit": "#F2C14E"
+    },
+    {
+      "id": "grey",
+      "name": "Arjun (snooze road)",
+      "role": "same man, tired timeline",
+      "color": "#5B6B7A",
+      "skin": "#C68642",
+      "hair": "#1A120B",
+      "outfit": "#7A8CA3"
+    },
+    {
+      "id": "amma",
+      "name": "Amma",
+      "role": "his mother, gentle wisdom",
+      "color": "#EF476F",
+      "skin": "#A9713F",
+      "hair": "#E8E8E8",
+      "outfit": "#B565D8"
+    },
+    {
+      "id": "raman",
+      "name": "Raman Uncle",
+      "role": "neighbour who walks every morning",
+      "color": "#2E86AB",
+      "skin": "#8D5A33",
+      "hair": "#E8E8E8",
+      "outfit": "#E4572E"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Same alarm, two lives",
+      "setting": "home",
+      "time_of_day": "dawn",
+      "mood": "serious",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        },
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "determined"
+        }
+      ],
+      "props": [
+        "clock"
+      ],
+      "narration": "Same man. Same alarm. One decision, repeated for ten years. This is you, Arjun, at twenty five, and this morning your life quietly splits into two roads."
+    },
+    {
+      "id": "scene-02",
+      "chapter": "The two mornings",
+      "setting": "home",
+      "time_of_day": "dawn",
+      "mood": "sad",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "props": [
+        "clock"
+      ],
+      "narration": "On the first road, you press snooze. Then again. The phone glows, the news shouts, and before your feet touch the floor, the world has already tired you."
+    },
+    {
+      "id": "scene-03",
+      "setting": "home",
+      "time_of_day": "dawn",
+      "mood": "hopeful",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "bottle"
+      ],
+      "narration": "On the second road, you sit up. One glass of water. One open window. Five slow breaths while the sky turns gold. Nothing heroic. Just five minutes that belong to you."
+    },
+    {
+      "id": "scene-04",
+      "setting": "street",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "happy"
+        },
+        {
+          "id": "raman",
+          "pose": "walk",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "Outside, Raman Uncle is already walking, as he has for thirty years. He smiles and says, come, the morning is free, but it does not wait for anyone."
+    },
+    {
+      "id": "scene-05",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "funny",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "run",
+          "expression": "surprised"
+        }
+      ],
+      "props": [
+        "cup"
+      ],
+      "narration": "Meanwhile, the other you is running. One shoe, cold tea, a bus already leaving. Every morning begins with an apology, and every apology steals a little confidence."
+    },
+    {
+      "id": "scene-06",
+      "setting": "kitchen",
+      "time_of_day": "morning",
+      "mood": "calm",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "amma",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "cup"
+      ],
+      "narration": "Amma watches you eat in peace and says her famous line. The day begins before the phone does, Arjun. Guard the first minutes, and the day will guard you."
+    },
+    {
+      "id": "scene-07",
+      "setting": "street",
+      "time_of_day": "morning",
+      "mood": "determined",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "determined"
+        }
+      ],
+      "props": [],
+      "narration": "Five minutes becomes ten. Ten becomes a habit. You are not training for a race. You are training your mind to keep one small promise, every single day."
+    },
+    {
+      "id": "scene-08",
+      "setting": "home",
+      "time_of_day": "night",
+      "mood": "sad",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "props": [
+        "lamp"
+      ],
+      "narration": "The snooze road also keeps its promise. Late nights, bright screens, heavy mornings. You tell yourself, from Monday I will change. But Monday keeps moving."
+    },
+    {
+      "id": "scene-09",
+      "chapter": "Year 1: small strength",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "hopeful",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "exercise",
+          "expression": "determined"
+        }
+      ],
+      "props": [
+        "mat"
+      ],
+      "narration": "One year passes. The walking you stretches on a mat, shoulders open, breath steady. Small strength, quietly compounding, like interest in a bank you finally respect."
+    },
+    {
+      "id": "scene-10",
+      "setting": "home",
+      "time_of_day": "noon",
+      "mood": "serious",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "think",
+          "expression": "thinking"
+        }
+      ],
+      "props": [],
+      "narration": "At work, a colleague makes a mistake. The tired you snaps before thinking. The words leave fast, and regret arrives slowly, all evening, like an uninvited guest."
+    },
+    {
+      "id": "scene-11",
+      "setting": "home",
+      "time_of_day": "noon",
+      "mood": "calm",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "On the other road, the same mistake happens. But you slept well. You breathe, you listen, you solve. People begin to say, Arjun is the calm one here."
+    },
+    {
+      "id": "scene-12",
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "happy"
+        },
+        {
+          "id": "raman",
+          "pose": "walk",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "Raman Uncle notices. Discipline is not punishment, he says. It is self respect, practised in small doses, before the world starts asking you for everything."
+    },
+    {
+      "id": "scene-13",
+      "chapter": "Year 3: the station stairs",
+      "setting": "street",
+      "time_of_day": "morning",
+      "mood": "sad",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "run",
+          "expression": "sad"
+        }
+      ],
+      "props": [
+        "basket"
+      ],
+      "narration": "Three years pass. At the station stairs, the snooze you arrives breathless and late, bag banging, heart pounding, watching the train doors close in his face."
+    },
+    {
+      "id": "scene-14",
+      "setting": "street",
+      "time_of_day": "morning",
+      "mood": "proud",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "carry",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "basket"
+      ],
+      "narration": "Minutes earlier, the walking you climbed those same stairs easily, carrying an elderly woman's basket, and still caught the train. She blessed him. He remembered it all day."
+    },
+    {
+      "id": "scene-15",
+      "setting": "home",
+      "time_of_day": "night",
+      "mood": "serious",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "thinking"
+        }
+      ],
+      "props": [
+        "lamp"
+      ],
+      "narration": "But wait. The real difference was still hiding. It was not the stairs. It was not the train. It was what each of you did when life became heavy."
+    },
+    {
+      "id": "scene-16",
+      "chapter": "Year 5: when life gets heavy",
+      "setting": "home",
+      "time_of_day": "night",
+      "mood": "sad",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "props": [],
+      "narration": "Five years in, work pressure rises. Deadlines, bills, family worries. The tired you scrolls past midnight, searching for rest inside the very thing stealing it."
+    },
+    {
+      "id": "scene-17",
+      "setting": "garden",
+      "time_of_day": "night",
+      "mood": "hopeful",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "plant"
+      ],
+      "narration": "The walking you goes to the rooftop instead. Cool air. Slow breaths. Then he calls Amma, just to hear her voice. Gratitude, practised daily, becomes armour."
+    },
+    {
+      "id": "scene-18",
+      "setting": "kitchen",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "amma",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "warm",
+          "pose": "sit",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "apple"
+      ],
+      "narration": "Amma laughs on the phone. You sound like your grandfather, she says. He also walked before sunrise. He said mornings are where character is quietly built."
+    },
+    {
+      "id": "scene-19",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "determined",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "exercise",
+          "expression": "proud"
+        }
+      ],
+      "props": [
+        "dumbbell"
+      ],
+      "narration": "Your body changes slowly, honestly. Stronger legs, straighter back, deeper sleep. No magic, no shortcuts. Just a man keeping faith with himself, five minutes at a time."
+    },
+    {
+      "id": "scene-20",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "sad",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "props": [
+        "clock"
+      ],
+      "narration": "The other you buys new shoes, new plans, new promises. But motivation visits rarely, and habits live with us daily. Without a system, every Monday feels the same."
+    },
+    {
+      "id": "scene-21",
+      "setting": "park",
+      "time_of_day": "sunset",
+      "mood": "calm",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "calm"
+        },
+        {
+          "id": "raman",
+          "pose": "walk",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "Raman Uncle grows older, his steps slower. Now you match his pace. One morning he says, you once borrowed my habit. Now it is yours to lend."
+    },
+    {
+      "id": "scene-22",
+      "chapter": "Year 7: the hospital wait",
+      "setting": "street",
+      "time_of_day": "afternoon",
+      "mood": "serious",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "stand",
+          "expression": "thinking"
+        }
+      ],
+      "props": [],
+      "narration": "Seven years in, both of you receive the same phone call. Amma needs a routine hospital checkup. Nothing alarming, the doctor says. But your heart does not listen."
+    },
+    {
+      "id": "scene-23",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "serious",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        },
+        {
+          "id": "amma",
+          "pose": "sit",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "In the waiting room, the tired you cannot sit still. Phone, worry, phone again. Amma pats his hand and comforts him, when he came to comfort her."
+    },
+    {
+      "id": "scene-24",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "calm",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "sit",
+          "expression": "calm"
+        },
+        {
+          "id": "amma",
+          "pose": "sit",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "bottle"
+      ],
+      "narration": "On the other road, you bring water, the reports, and your full attention. Amma smiles. See, she says, your mornings made you present. That is the real strength."
+    },
+    {
+      "id": "scene-25",
+      "setting": "home",
+      "time_of_day": "sunset",
+      "mood": "hopeful",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "amma",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "The checkup is fine. Walking home together, Amma holds your arm, not because she must, but because she wants to. Some rewards never appear on any report."
+    },
+    {
+      "id": "scene-26",
+      "chapter": "Year 10: the park bench",
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "serious",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        },
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "Ten years after that alarm, the two Arjuns meet on the same park bench. One looks older than his age. The other looks like morning itself."
+    },
+    {
+      "id": "scene-27",
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "hopeful",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "think",
+          "expression": "thinking"
+        },
+        {
+          "id": "warm",
+          "pose": "sit",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "The tired you asks the question burning in his chest. What did you do differently? Was it money? Luck? A secret I never found?"
+    },
+    {
+      "id": "scene-28",
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "point",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "clock"
+      ],
+      "narration": "The walking you smiles. Nothing big, brother. Five minutes. Water, sunlight, a short walk, deep breaths. Every morning, especially on the mornings I did not feel like it."
+    },
+    {
+      "id": "scene-29",
+      "setting": "park",
+      "time_of_day": "sunset",
+      "mood": "calm",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "stand",
+          "expression": "determined"
+        },
+        {
+          "id": "warm",
+          "pose": "wave",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "The two roads merge, as roads in stories can. The tired you stands, stretches his stiff shoulders, and looks at the sunrise like an old friend returning."
+    },
+    {
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "Some mornings it rains. You walk anyway, umbrella up, streets shining. The habit stops depending on mood, and that is exactly when it starts changing your character.",
+      "id": "scene-30"
+    },
+    {
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "sad",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "props": [
+        "umbrella"
+      ],
+      "narration": "On the snooze road, rain becomes one more reason to stay in bed. Reasons are never in short supply. Energy is. And energy is built, not found.",
+      "id": "scene-31"
+    },
+    {
+      "setting": "market",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "carry",
+          "expression": "happy"
+        },
+        {
+          "id": "amma",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "basket"
+      ],
+      "narration": "At the market, vendors know your face now. You carry Amma's basket without being asked. Small kindnesses grow easily in a man who begins his day with himself.",
+      "id": "scene-32"
+    },
+    {
+      "setting": "home",
+      "time_of_day": "noon",
+      "mood": "proud",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "proud"
+        }
+      ],
+      "props": [],
+      "narration": "At work, you are trusted with bigger responsibilities. Not because you are the smartest in the room, but because you arrive steady, prepared, and fully awake.",
+      "id": "scene-33"
+    },
+    {
+      "setting": "home",
+      "time_of_day": "night",
+      "mood": "serious",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "think",
+          "expression": "thinking"
+        }
+      ],
+      "props": [
+        "lamp"
+      ],
+      "narration": "The other you works late to catch up with mornings he lost. He is not lazy. He is tired in a way sleep alone cannot repair.",
+      "id": "scene-34"
+    },
+    {
+      "setting": "garden",
+      "time_of_day": "morning",
+      "mood": "calm",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "exercise",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "mat"
+      ],
+      "narration": "You add two minutes of stretching, one minute of gratitude. You thank your legs, your breath, your mother, your street. Gratitude turns routine into ritual.",
+      "id": "scene-35"
+    },
+    {
+      "setting": "street",
+      "time_of_day": "sunset",
+      "mood": "hopeful",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "happy"
+        },
+        {
+          "id": "raman",
+          "pose": "walk",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "A young neighbour starts joining your walk, phone in pocket, yawning. Raman Uncle winks at you. See, habits are contagious too. Choose which ones you spread.",
+      "id": "scene-36"
+    },
+    {
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "determined",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "stand",
+          "expression": "determined"
+        }
+      ],
+      "props": [
+        "clock"
+      ],
+      "narration": "Once, the snooze you tries. Three good mornings, then a late night, then surrender. He learns the hardest lesson. Starting is easy. Returning after failure is the skill.",
+      "id": "scene-37"
+    },
+    {
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "calm",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "sit",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "book"
+      ],
+      "narration": "You begin reading ten pages with your morning tea. Five minutes of body, five minutes of mind. The compound interest of a life is paid in quiet currencies.",
+      "id": "scene-38"
+    },
+    {
+      "setting": "home",
+      "time_of_day": "sunset",
+      "mood": "happy",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "amma",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "warm",
+          "pose": "carry",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "plant"
+      ],
+      "narration": "Amma plants a tulsi near the window and names it after your habit. Water it daily, she says, like your mornings. Small care, given daily, becomes shade.",
+      "id": "scene-39"
+    },
+    {
+      "setting": "street",
+      "time_of_day": "morning",
+      "mood": "proud",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "run",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "One Sunday, you jog a full round of the park, laughing like a boy. The man who once negotiated with his alarm now negotiates with nobody.",
+      "id": "scene-40"
+    },
+    {
+      "setting": "park",
+      "time_of_day": "sunset",
+      "mood": "hopeful",
+      "camera": "pan_left",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "sit",
+          "expression": "thinking"
+        },
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "narration": "And so, when the two of you finally meet, the question is not really about five minutes. It is about ten years of mornings, and who they quietly made.",
+      "id": "scene-41"
+    },
+    {
+      "setting": "home",
+      "time_of_day": "dawn",
+      "mood": "calm",
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        "bottle"
+      ],
+      "narration": "Notice what the habit really is. Not exercise. Not productivity. It is a daily appointment with yourself, kept before anyone else can cancel it for you.",
+      "id": "scene-42"
+    },
+    {
+      "setting": "street",
+      "time_of_day": "morning",
+      "mood": "sad",
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "id": "grey",
+          "pose": "walk",
+          "expression": "sad"
+        }
+      ],
+      "props": [],
+      "narration": "The snooze road has appointments too, with traffic, with deadlines, with regret. Everyone serves a master every morning. The only choice is which one.",
+      "id": "scene-43"
+    },
+    {
+      "setting": "park",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "happy"
+        },
+        {
+          "id": "raman",
+          "pose": "wave",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "Years later, people will ask Raman Uncle his secret. He will point at you and laugh. Ask him. He thinks it was five minutes. It was ten years.",
+      "id": "scene-44"
+    },
+    {
+      "setting": "garden",
+      "time_of_day": "sunset",
+      "mood": "hopeful",
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "proud"
+        },
+        {
+          "id": "amma",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "props": [
+        "plant"
+      ],
+      "narration": "And Amma will water the tulsi and say, a life does not change in a day, children. It changes in the days you refuse to waste.",
+      "id": "scene-45"
+    },
+    {
+      "id": "scene-46",
+      "chapter": "Tomorrow morning",
+      "setting": "home",
+      "time_of_day": "dawn",
+      "mood": "determined",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "determined"
+        }
+      ],
+      "props": [
+        "clock"
+      ],
+      "narration": "Tomorrow, the alarm will ring for you too. The phone will glow. The blanket will whisper. And five small minutes will stand quietly, waiting for your answer."
+    },
+    {
+      "id": "scene-47",
+      "setting": "street",
+      "time_of_day": "dawn",
+      "mood": "happy",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "walk",
+          "expression": "happy"
+        },
+        {
+          "id": "raman",
+          "pose": "walk",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "Raman Uncle is waiting at the corner, older now, smiling. You came, he says. And you realise the habit was never only about health. It was about showing up."
+    },
+    {
+      "id": "scene-48",
+      "setting": "garden",
+      "time_of_day": "morning",
+      "mood": "hopeful",
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "id": "warm",
+          "pose": "stand",
+          "expression": "proud"
+        }
+      ],
+      "props": [
+        "plant"
+      ],
+      "narration": "So here is the pause this channel asks of you. Tomorrow morning, give yourself five minutes before you give the world your day. Small habits decide who we become."
+    },
+    {
+      "id": "scene-49",
+      "setting": "home",
+      "time_of_day": "morning",
+      "mood": "happy",
+      "camera": "pan_right",
+      "characters": [
+        {
+          "id": "amma",
+          "pose": "wave",
+          "expression": "happy"
+        },
+        {
+          "id": "warm",
+          "pose": "wave",
+          "expression": "happy"
+        }
+      ],
+      "props": [],
+      "narration": "Amma waves from the window. The sun climbs. And somewhere, a future version of you is already grateful for the decision you are about to make."
+    }
+  ],
+  "youtube": {
+    "title": "What If 5 Minutes Every Morning Changed the Next 10 Years of Your Life? | The Optimist's Pause",
+    "description": "One alarm clock. Two versions of the same man. In one life, Arjun snoozes and scrolls for ten years. In the other, he gives himself five minutes every morning — water, sunlight, a short walk, deep breaths. An original animated story about small habits, discipline and gratitude. What will your five minutes be tomorrow?",
+    "tags": [
+      "morning routine",
+      "small habits",
+      "discipline story",
+      "fitness habit",
+      "animated moral story",
+      "what if story",
+      "the optimist's pause",
+      "5 minute morning"
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "characters": [
+    {
+      "color": "#2E86AB",
+      "hair": "#141414",
+      "id": "ravi",
+      "name": "Ravi",
+      "outfit": "#00A6A6",
+      "role": "office worker learning a habit",
+      "skin": "#C68642"
+    },
+    {
+      "color": "#EF476F",
+      "hair": "#2B2118",
+      "id": "meera",
+      "name": "Meera",
+      "outfit": "#F15BB5",
+      "role": "encouraging sister",
+      "skin": "#F2C49B"
+    }
+  ],
+  "kind": "fitness",
+  "language": "en",
+  "moral": "You do not need a perfect workout. Five honest minutes every morning can change your whole day.",
+  "scenes": [
+    {
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "expression": "sad",
+          "id": "ravi",
+          "pose": "sit"
+        }
+      ],
+      "id": "scene-01",
+      "mood": "funny",
+      "narration": "Every morning, Ravi's alarm rang, and every morning Ravi pressed snooze. I will exercise tomorrow, he mumbled, when I have more time, more energy, and the perfect plan.",
+      "props": [
+        "clock"
+      ],
+      "setting": "home",
+      "time_of_day": "dawn"
+    },
+    {
+      "camera": "pan_left",
+      "characters": [
+        {
+          "expression": "happy",
+          "id": "meera",
+          "pose": "point"
+        },
+        {
+          "expression": "thinking",
+          "id": "ravi",
+          "pose": "think"
+        }
+      ],
+      "id": "scene-02",
+      "mood": "hopeful",
+      "narration": "One Sunday, his sister Meera arrived with a rolled-up mat and a big smile. Forget perfect, she said. Give me five minutes tomorrow. Just five. Anyone can do five.",
+      "props": [
+        "mat"
+      ],
+      "setting": "home",
+      "time_of_day": "morning"
+    },
+    {
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "expression": "surprised",
+          "id": "ravi",
+          "pose": "exercise"
+        },
+        {
+          "expression": "happy",
+          "id": "meera",
+          "pose": "exercise"
+        }
+      ],
+      "id": "scene-03",
+      "mood": "happy",
+      "narration": "Minute one: stretch tall like a tree. Minute two: march in place and swing your arms. Ravi laughed, his sleepy body waking up, his heart beating a happy drum.",
+      "props": [
+        "mat",
+        "bottle"
+      ],
+      "setting": "park",
+      "time_of_day": "morning"
+    },
+    {
+      "camera": "pan_right",
+      "characters": [
+        {
+          "expression": "determined",
+          "id": "ravi",
+          "pose": "exercise"
+        },
+        {
+          "expression": "happy",
+          "id": "meera",
+          "pose": "point"
+        }
+      ],
+      "id": "scene-04",
+      "mood": "determined",
+      "narration": "Minutes three and four: gentle squats and wall push-ups, slow and steady. No heavy weights, no pain, just honest movement. Meera counted, and Ravi surprised himself by smiling.",
+      "props": [
+        "dumbbell",
+        "bottle"
+      ],
+      "setting": "gym",
+      "time_of_day": "morning"
+    },
+    {
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "expression": "calm",
+          "id": "ravi",
+          "pose": "stand"
+        }
+      ],
+      "id": "scene-05",
+      "mood": "calm",
+      "narration": "Minute five was Ravi's favourite: stand tall, breathe in the fresh morning air, and think of one good thing about the day. His mind felt as light as his body.",
+      "props": [
+        "plant",
+        "apple"
+      ],
+      "setting": "garden",
+      "time_of_day": "morning"
+    },
+    {
+      "camera": "pan_right",
+      "characters": [
+        {
+          "expression": "proud",
+          "id": "ravi",
+          "pose": "run"
+        }
+      ],
+      "id": "scene-06",
+      "mood": "proud",
+      "narration": "Day after day, Ravi kept his five minutes. Some days became ten, then twenty. His steps grew quicker, his sleep grew deeper, and the snooze button finally lost its power.",
+      "props": [
+        "bicycle"
+      ],
+      "setting": "street",
+      "time_of_day": "morning"
+    },
+    {
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "expression": "proud",
+          "id": "ravi",
+          "pose": "wave"
+        },
+        {
+          "expression": "happy",
+          "id": "meera",
+          "pose": "wave"
+        }
+      ],
+      "id": "scene-07",
+      "mood": "proud",
+      "narration": "A month later, Meera asked, so, was five minutes enough? Ravi grinned. Five minutes was never the goal. It was the door. And every morning now, I walk through it.",
+      "props": [
+        "ball",
+        "bottle"
+      ],
+      "setting": "park",
+      "time_of_day": "sunset"
+    }
+  ],
+  "slug": "five-minute-morning",
+  "title": "The Five-Minute Morning",
+  "youtube": {
+    "description": "Ravi kept waiting for the perfect day to start exercising. Then his sister Meera showed him the five-minute morning: stretch, march, squat, breathe, smile. A gentle animated story about building a healthy habit, one small morning at a time.",
+    "tags": [
+      "fitness habit",
+      "morning exercise",
+      "healthy habits",
+      "animated story",
+      "motivation",
+      "the optimist's pause"
+    ],
+    "title": "The Five-Minute Morning | A Fitness Habit Story | The Optimist's Pause"
+  }
+}

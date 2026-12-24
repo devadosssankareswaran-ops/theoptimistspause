@@ -1,0 +1,7 @@
+# Optional narration voices. The pipeline works without these (silent
+# timed scenes + captions), and setup.bat installs pyttsx3 for you.
+pyttsx3>=2.90        # offline; uses Windows SAPI voices on Windows
+edge-tts>=6.1        # optional nicer voices; needs internet when rendering
+# Puppet character animation (optimist_pause/puppet.py): segmentation + inpaint
+rembg[cpu]
+opencv-python-headless

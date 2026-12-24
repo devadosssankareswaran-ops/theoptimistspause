@@ -1,0 +1,296 @@
+{
+ "end_question": "Who eats last in your home?",
+ "end_seconds": 2.8,
+ "hook_text": [
+  "SHE ATE LAST.",
+  "EVERY DAY.",
+  "FOR 20 YEARS."
+ ],
+ "scenes": [
+  {
+   "actors": [
+    {
+     "char": "meera",
+     "expression": "tear",
+     "facing": 1,
+     "ground": 1570,
+     "height": 1090,
+     "layer": 1,
+     "pose": "eat",
+     "x": 560
+    }
+   ],
+   "background": "kitchen",
+   "camera": {
+    "pan": 10,
+    "zoom_from": 1.0,
+    "zoom_to": 1.07
+   },
+   "id": "a1-s1-hook",
+   "narration": "For twenty years, Meera ate last. Every single day."
+  },
+  {
+   "actors": [
+    {
+     "chair": true,
+     "char": "husband",
+     "expression": "smile",
+     "facing": 1,
+     "ground": 1470,
+     "height": 900,
+     "layer": 1,
+     "pose": "sit_eat",
+     "x": 285
+    },
+    {
+     "chair": true,
+     "char": "son",
+     "expression": "smile",
+     "facing": 1,
+     "ground": 1450,
+     "height": 700,
+     "layer": 1,
+     "pose": "sit_eat",
+     "x": 545
+    },
+    {
+     "chair": true,
+     "char": "daughter",
+     "expression": "neutral",
+     "facing": -1,
+     "ground": 1460,
+     "height": 720,
+     "layer": 1,
+     "pose": "sit_eat",
+     "x": 795
+    },
+    {
+     "char": "meera",
+     "expression": "neutral",
+     "facing": 1,
+     "ground": 1610,
+     "height": 1040,
+     "layer": 2,
+     "move": {
+      "delay": 0.2,
+      "from_x": 235,
+      "tail": 0.6,
+      "to_x": 770
+     },
+     "pose": "walk_plate",
+     "x": 540
+    }
+   ],
+   "background": "dining",
+   "camera": {
+    "pan": -14,
+    "zoom_from": 1.0,
+    "zoom_to": 1.05
+   },
+   "id": "a1-s2-serve",
+   "narration": "She served hot food to everyone first. Husband, children, guests. Her own plate always waited.",
+   "table": true,
+   "table_plates": 3,
+   "table_y": 1190
+  },
+  {
+   "actors": [
+    {
+     "char": "meera",
+     "expression": "sad",
+     "facing": 1,
+     "ground": 1570,
+     "height": 1090,
+     "layer": 1,
+     "pose": "eat",
+     "x": 520
+    }
+   ],
+   "background": "kitchen",
+   "camera": {
+    "pan": 8,
+    "zoom_from": 1.03,
+    "zoom_to": 1.1
+   },
+   "id": "a1-s3-leftovers",
+   "narration": "Then, standing alone in the kitchen, she ate what was left. Cold rice. Cold dal. Silence."
+  },
+  {
+   "actors": [
+    {
+     "char": "meera",
+     "expression": "sad",
+     "facing": -1,
+     "ground": 1550,
+     "height": 1020,
+     "layer": 1,
+     "pose": "eat",
+     "x": 720
+    },
+    {
+     "char": "daughter",
+     "expression": "sad",
+     "facing": 1,
+     "ground": 1540,
+     "height": 800,
+     "layer": 2,
+     "pose": "stand",
+     "x": 255
+    }
+   ],
+   "background": "kitchen",
+   "camera": {
+    "pan": -10,
+    "zoom_from": 1.0,
+    "zoom_to": 1.05
+   },
+   "id": "a1-s4-daughter-sees",
+   "narration": "One evening, her daughter stopped at the door. She saw her mother eating alone. Standing. Again."
+  },
+  {
+   "actors": [
+    {
+     "chair": true,
+     "char": "husband",
+     "expression": "surprised",
+     "facing": 1,
+     "ground": 1470,
+     "height": 900,
+     "layer": 1,
+     "pose": "sit",
+     "x": 255
+    },
+    {
+     "chair": true,
+     "char": "daughter",
+     "expression": "smile",
+     "facing": 1,
+     "ground": 1560,
+     "height": 800,
+     "layer": 2,
+     "pose": "pull",
+     "x": 435,
+     "chair_dx": 215
+    },
+    {
+     "char": "meera",
+     "expression": "surprised",
+     "facing": -1,
+     "ground": 1580,
+     "height": 1030,
+     "layer": 2,
+     "pose": "hold_plate",
+     "x": 845
+    }
+   ],
+   "background": "dining",
+   "camera": {
+    "pan": 12,
+    "zoom_from": 1.0,
+    "zoom_to": 1.06
+   },
+   "id": "a1-s5-chair",
+   "narration": "She pulled a chair to the table and said, Amma, sit. Today, we serve you.",
+   "table": true,
+   "table_plates": 3,
+   "table_y": 1190
+  },
+  {
+   "actors": [
+    {
+     "chair": true,
+     "char": "husband",
+     "expression": "smile",
+     "facing": 1,
+     "ground": 1470,
+     "height": 900,
+     "layer": 1,
+     "pose": "sit",
+     "x": 290
+    },
+    {
+     "chair": true,
+     "char": "meera",
+     "expression": "tear",
+     "facing": 1,
+     "ground": 1490,
+     "height": 950,
+     "layer": 1,
+     "pose": "sit",
+     "x": 565
+    },
+    {
+     "char": "daughter",
+     "expression": "smile",
+     "facing": -1,
+     "ground": 1570,
+     "height": 800,
+     "layer": 2,
+     "pose": "serve",
+     "x": 885
+    }
+   ],
+   "background": "dining",
+   "camera": {
+    "pan": 6,
+    "zoom_from": 1.02,
+    "zoom_to": 1.09
+   },
+   "id": "a1-s6-sits",
+   "narration": "Meera sat down slowly, like the chair was not hers. Then she cried, and she smiled.",
+   "table": true,
+   "table_plates": 3,
+   "table_y": 1210
+  },
+  {
+   "actors": [
+    {
+     "chair": true,
+     "char": "husband",
+     "expression": "smile",
+     "facing": 1,
+     "ground": 1470,
+     "height": 900,
+     "layer": 1,
+     "pose": "sit_eat",
+     "x": 300
+    },
+    {
+     "chair": true,
+     "char": "meera",
+     "expression": "smile",
+     "facing": 1,
+     "ground": 1490,
+     "height": 950,
+     "layer": 1,
+     "pose": "sit_eat",
+     "x": 560
+    },
+    {
+     "chair": true,
+     "char": "daughter",
+     "expression": "smile",
+     "facing": -1,
+     "ground": 1460,
+     "height": 720,
+     "layer": 1,
+     "pose": "sit_eat",
+     "x": 815
+    }
+   ],
+   "background": "dining",
+   "camera": {
+    "pan": 0,
+    "zoom_from": 1.0,
+    "zoom_to": 1.05
+   },
+   "id": "a1-s7-payoff",
+   "narration": "Love is not only serving. Love also makes a seat for the one who serves. Who eats last in your home?",
+   "table": true,
+   "table_plates": 3,
+   "table_y": 1210
+  }
+ ],
+ "title": "She Ate Last Every Day for 20 Years",
+ "voice_speed": 0.84
+}

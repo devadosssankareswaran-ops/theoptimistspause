@@ -1,0 +1,208 @@
+{
+  "characters": [
+    {
+      "color": "#EF476F",
+      "hair": "#1A120B",
+      "id": "mira",
+      "name": "Mira",
+      "outfit": "#F2C14E",
+      "role": "young girl with a lantern",
+      "skin": "#C68642"
+    },
+    {
+      "color": "#2E86AB",
+      "hair": "#E8E8E8",
+      "id": "grandpa",
+      "name": "Grandpa Dev",
+      "outfit": "#7FB069",
+      "role": "wise grandfather",
+      "skin": "#A9713F"
+    },
+    {
+      "color": "#00BBF9",
+      "hair": "#2B2118",
+      "id": "arun",
+      "name": "Arun",
+      "outfit": "#E4572E",
+      "role": "neighbour boy",
+      "skin": "#F2C49B"
+    }
+  ],
+  "kind": "moral",
+  "language": "en",
+  "moral": "A small light, shared with kindness, can guide many people home.",
+  "scenes": [
+    {
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "expression": "happy",
+          "id": "mira",
+          "pose": "carry"
+        }
+      ],
+      "id": "scene-01",
+      "mood": "calm",
+      "narration": "In a small village between green hills lived Mira, a kind girl who owned one little lantern. Every evening she polished its glass until it shone like a tiny, brave star.",
+      "props": [
+        "lantern"
+      ],
+      "setting": "village",
+      "time_of_day": "sunset"
+    },
+    {
+      "camera": "pan_right",
+      "characters": [
+        {
+          "expression": "sad",
+          "id": "mira",
+          "pose": "think"
+        },
+        {
+          "expression": "calm",
+          "id": "grandpa",
+          "pose": "stand"
+        }
+      ],
+      "id": "scene-02",
+      "mood": "sad",
+      "narration": "But Mira often sighed, looking at the bright street lamps. My light is so small, she said. It cannot help anyone. Grandpa Dev only smiled and said, wait and see, little one.",
+      "props": [
+        "lamp"
+      ],
+      "setting": "street",
+      "time_of_day": "afternoon"
+    },
+    {
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "expression": "surprised",
+          "id": "arun",
+          "pose": "stand"
+        }
+      ],
+      "id": "scene-03",
+      "mood": "serious",
+      "narration": "That night, dark clouds covered the moon, and a sudden rain knocked out every street lamp in the village. The lanes turned black, and people called out, unsure of the way home.",
+      "props": [
+        "umbrella"
+      ],
+      "setting": "night",
+      "time_of_day": "night"
+    },
+    {
+      "camera": "pan_right",
+      "characters": [
+        {
+          "expression": "determined",
+          "id": "mira",
+          "pose": "walk"
+        },
+        {
+          "expression": "happy",
+          "id": "arun",
+          "pose": "walk"
+        }
+      ],
+      "id": "scene-04",
+      "mood": "hopeful",
+      "narration": "Mira did not wait. She lit her little lantern, held it high, and walked slowly down the lane, calling, follow my light. One by one, neighbours stepped out and followed her glowing path.",
+      "props": [
+        "lantern"
+      ],
+      "setting": "village",
+      "time_of_day": "night"
+    },
+    {
+      "camera": "zoom_in",
+      "characters": [
+        {
+          "expression": "determined",
+          "id": "mira",
+          "pose": "point"
+        },
+        {
+          "expression": "surprised",
+          "id": "arun",
+          "pose": "stand"
+        }
+      ],
+      "id": "scene-05",
+      "mood": "serious",
+      "narration": "At the river bridge, Arun slipped on the wet stones. Mira knelt beside him, raised the lantern close, and helped him up, step by careful step, until they crossed safely together.",
+      "props": [
+        "lantern"
+      ],
+      "setting": "river",
+      "time_of_day": "night"
+    },
+    {
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "expression": "proud",
+          "id": "mira",
+          "pose": "wave"
+        },
+        {
+          "expression": "happy",
+          "id": "grandpa",
+          "pose": "stand"
+        },
+        {
+          "expression": "happy",
+          "id": "arun",
+          "pose": "wave"
+        }
+      ],
+      "id": "scene-06",
+      "mood": "happy",
+      "narration": "Soon every family reached home safely. Doors opened, warm light spilled out, and the whole village glowed again, all because one small lantern had refused to stay dark.",
+      "props": [
+        "lantern",
+        "basket"
+      ],
+      "setting": "village",
+      "time_of_day": "night"
+    },
+    {
+      "camera": "zoom_out",
+      "characters": [
+        {
+          "expression": "proud",
+          "id": "mira",
+          "pose": "carry"
+        },
+        {
+          "expression": "happy",
+          "id": "grandpa",
+          "pose": "point"
+        }
+      ],
+      "id": "scene-07",
+      "mood": "proud",
+      "narration": "Next morning, Grandpa Dev said, you see, Mira, a light does not need to be big. It only needs to be shared. And Mira smiled, polishing her lantern with pride.",
+      "props": [
+        "plant",
+        "lantern"
+      ],
+      "setting": "garden",
+      "time_of_day": "morning"
+    }
+  ],
+  "slug": "the-little-lantern",
+  "title": "The Little Lantern",
+  "youtube": {
+    "description": "Mira's little lantern seems too small to matter — until one dark, rainy evening shows her that even a small light, shared kindly, can help a whole village find its way home. An original animated moral story for all ages.",
+    "tags": [
+      "moral story",
+      "kindness story",
+      "animated story",
+      "bedtime story",
+      "stories for kids",
+      "the optimist's pause"
+    ],
+    "title": "The Little Lantern | A Moral Story About Kindness | The Optimist's Pause"
+  }
+}

@@ -1,0 +1,332 @@
+{
+ "slug": "ep02-kavitha-lemon-rice",
+ "kind": "moral",
+ "language": "en",
+ "title": "What If Her Lemon Rice Paid the House Rent?",
+ "moral": "A skill used only for love can also build a life. Start small, start today.",
+ "characters": [
+  {
+   "id": "kavitha",
+   "name": "Kavitha",
+   "role": "34-year-old homemaker who starts a tiffin business",
+   "color": "#0E7C7B",
+   "skin": "#B07A4F",
+   "hair": "#1A120B",
+   "outfit": "#0E7C7B"
+  },
+  {
+   "id": "amma",
+   "name": "Amma",
+   "role": "her mother, courage and recipe",
+   "color": "#EF476F",
+   "skin": "#A9713F",
+   "hair": "#E8E8E8",
+   "outfit": "#B565D8"
+  },
+  {
+   "id": "ravi",
+   "name": "Ravi",
+   "role": "husband who learns to support her",
+   "color": "#2E86AB",
+   "skin": "#8D5A33",
+   "hair": "#1A120B",
+   "outfit": "#F2C14E"
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya",
+   "role": "8-year-old daughter",
+   "color": "#F2C14E",
+   "skin": "#C68642",
+   "hair": "#1A120B",
+   "outfit": "#EF476F"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene-01",
+   "chapter": "The rent notice",
+   "setting": "home",
+   "time_of_day": "dawn",
+   "mood": "serious",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Kavitha serves lemon rice with a smile. On the fridge, a rent notice waits. Twelve years of cooking. Never one rupee earned."
+  },
+  {
+   "id": "scene-02",
+   "chapter": "Invisible",
+   "setting": "home",
+   "time_of_day": "morning",
+   "mood": "sad",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Her degree sleeps in a drawer. Her days belong to everyone else, and her dreams stay quietly postponed."
+  },
+  {
+   "id": "scene-03",
+   "chapter": "The spark",
+   "setting": "home",
+   "time_of_day": "morning",
+   "mood": "hopeful",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Neighbour Mrs. Rao tastes the lemon rice. Why don't you sell this? My office would order it daily."
+  },
+  {
+   "id": "scene-04",
+   "chapter": "Amma's courage",
+   "setting": "home",
+   "time_of_day": "morning",
+   "mood": "warm",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Her mother says, this recipe carried our family through hard years. Maybe it can carry you too."
+  },
+  {
+   "id": "scene-05",
+   "chapter": "Five boxes",
+   "setting": "kitchen",
+   "time_of_day": "dawn",
+   "mood": "determined",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Next morning, five tiffin boxes stand in a row. Her hands shake. Small, she whispers. But mine."
+  },
+  {
+   "id": "scene-06",
+   "chapter": "First earning",
+   "setting": "street",
+   "time_of_day": "morning",
+   "mood": "joyful",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "By evening, five empty boxes return, and five hundred rupees rest in her palm, like a certificate."
+  },
+  {
+   "id": "scene-07",
+   "chapter": "Setback",
+   "setting": "street",
+   "time_of_day": "evening",
+   "mood": "sad",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Then rain ruins a delivery. Relatives ask, why work when your husband earns? Kavitha nearly quits."
+  },
+  {
+   "id": "scene-08",
+   "chapter": "The question",
+   "setting": "home",
+   "time_of_day": "night",
+   "mood": "serious",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Her daughter asks, Amma, why is your name not on the box? Kavitha has tears, and then resolve."
+  },
+  {
+   "id": "scene-09",
+   "chapter": "Her name",
+   "setting": "kitchen",
+   "time_of_day": "dawn",
+   "mood": "determined",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "She prints simple labels: Kavitha's Kitchen. Her work finally carries her name."
+  },
+  {
+   "id": "scene-10",
+   "chapter": "Ten minutes for herself",
+   "setting": "park",
+   "time_of_day": "dawn",
+   "mood": "calm",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "She takes ten minutes each morning: a walk, deep breaths, sunlight. A business needs a healthy woman."
+  },
+  {
+   "id": "scene-11",
+   "chapter": "Learning",
+   "setting": "home",
+   "time_of_day": "evening",
+   "mood": "hopeful",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "She learns phone payments, writes every rupee down, and Ravi packs boxes beside her."
+  },
+  {
+   "id": "scene-12",
+   "chapter": "Growth",
+   "setting": "kitchen",
+   "time_of_day": "morning",
+   "mood": "joyful",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Five boxes become twenty, then fifty. Another homemaker, Lakshmi, joins her with fair pay."
+  },
+  {
+   "id": "scene-13",
+   "chapter": "Rent day",
+   "setting": "home",
+   "time_of_day": "morning",
+   "mood": "joyful",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "On rent day, Kavitha pays from her own earnings. The family celebrates with the same lemon rice."
+  },
+  {
+   "id": "scene-14",
+   "chapter": "The essay",
+   "setting": "school",
+   "time_of_day": "morning",
+   "mood": "warm",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "Her daughter reads her essay: my mother runs a business from our home. Kavitha cries, smiling."
+  },
+  {
+   "id": "scene-15",
+   "chapter": "Payoff",
+   "setting": "kitchen",
+   "time_of_day": "morning",
+   "mood": "hopeful",
+   "camera": "zoom_in",
+   "characters": [
+    {
+     "id": "kavitha",
+     "pose": "stand",
+     "expression": "determined"
+    }
+   ],
+   "props": [
+    "tiffin box"
+   ],
+   "narration": "A skill used only for love can also build a life. What skill in your home waits for its first customer?"
+  }
+ ]
+}
