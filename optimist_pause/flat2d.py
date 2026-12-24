@@ -726,26 +726,21 @@ def _draw_character(char, pose, expression, t, height, facing):
         d.ellipse([lx + facing * U(0.10) - U(0.032), ly + U(0.02),
                    lx + facing * U(0.10) + U(0.032), ly + U(0.07)],
                   fill=(120, 128, 140))
-    img = _anime_finish(img)
     img = img.resize((sw, sh), Image.LANCZOS)
+    img = _anime_finish(img)  # outline at final size: much faster
     return img
 
 
 def _anime_finish(img):
-    """v3: cel-shading bands + clean dark silhouette outline."""
-    # quantize colours into cel bands (keep alpha)
-    rgb = img.convert("RGB")
-    lut = []
-    levels = 9
-    for i in range(256):
-        q = min(1.0, (round(i / 255 * (levels - 1)) + 0.35) / (levels - 1))
-        lut.append(int(q * 255))
-    rgb = rgb.point(lut * 3)
+    """v3: saturated cel look + clean dark silhouette outline.
+    (Colour quantization was tried and rejected in QC: banding on skin.)"""
+    from PIL import ImageEnhance
+    rgb = ImageEnhance.Color(img.convert("RGB")).enhance(1.18)
+    rgb = ImageEnhance.Brightness(rgb).enhance(1.04)
     out = rgb.convert("RGBA")
     out.putalpha(img.getchannel("A"))
-    # dark outline: dilated alpha behind sprite
     alpha = img.getchannel("A")
-    dil = alpha.filter(ImageFilter.MaxFilter(9))
+    dil = alpha.filter(ImageFilter.MaxFilter(5))
     outline = Image.new("RGBA", img.size, (42, 26, 24, 255))
     outline.putalpha(dil)
     outline.alpha_composite(out)
